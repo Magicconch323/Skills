@@ -1,7 +1,7 @@
 # Skills 索引
 
 > 唯一实体位置：`skills/<skill-name>/SKILL.md`（独立仓库 Magicconch323/Skills）。文件夹名 = SKILL.md 里的 `name`。
-> 维护：大管家 Bot。最后更新：2026-10-24（用户级：fortune/bazi/cyber-divination 待重审；人名 baby-name/chinese-naming 已归档；已删 namer/brand-naming/naming-assistant）。
+> 维护：大管家 Bot。最后更新：2026-11-23（用户级：fortune/bazi/cyber-divination 待重审；人名 baby-name/chinese-naming 已归档；已删 namer/brand-naming/naming-assistant）。
 
 | 来源 | Skill | 用途 | 路径 |
 |---|---|---|---|
@@ -13,6 +13,7 @@
 | 自写 | **renovation-knowledge-index** | 装修问答：查 知识库/装修资料 并联网核实（触发词「执行装修skill」）；2026-10-16 起归图书馆 | `skills/renovation-knowledge-index/SKILL.md` |
 | 自写 | **chord-sheet** | 和弦谱：产出 A4 单页 .docx 和弦谱，存 Project/和弦谱/ | `skills/chord-sheet/SKILL.md` |
 | 自写 | **suno-prompt** | Suno v6 提示词包：Style / Exclude / Controls / 歌词骨架 + 校验脚本（归提示词工程师） | `skills/suno-prompt/SKILL.md` |
+| 自写 | **lyrics-author** | 中文作词：按作者语料推断味道来写改歌词；约定触发后先问再写，不直接出第一稿 | `skills/lyrics-author/SKILL.md` |
 | 自写 | **midjourney-prompt** | Midjourney V8.2 提示词：固定结构、参数速查、中文转英文（归提示词工程师） | `skills/midjourney-prompt/SKILL.md` |
 | 自写 | **audio-analysis** | 音频节奏分析：beat_this + librosa → 节拍网格/粗分鼓点/段落 JSON + CSV（归音频工程师；10/23 前不运行） | `skills/audio-analysis/SKILL.md` |
 | 自写 | **web-design-workflow** | 「现在开始网页设计」总工作流：选栈、加载其他前端 skill、反 AI 模板审美 | `skills/web-design-workflow/SKILL.md` |
@@ -66,8 +67,8 @@
 | 用户级 GitHub | **bazi** | jinchenma94/bazi-skill「赛博算命」：八字排盘 `pai_pan.py`（归大师） | `C:\Users\Administrator\.cursor\skills\bazi\` |
 | 用户级 GitHub | **cyber-divination** | fysh1010/cyber-divination：小六壬/八字/婚姻/奇门综合占卜（归大师；排盘优先 bazi） | `C:\Users\Administrator\.cursor\skills\cyber-divination\` |
 | 用户级 GitHub | **fortune** | ai-freer/fortune-skill：八字+紫微（归大师；排盘优先 bazi，紫微可用本 skill） | `C:\Users\Administrator\.cursor\skills\fortune\` |
-| 用户级 GitHub | **chinese-naming** | **已撤销归档** Bots/_版本/已撤销-skill-20261024/chinese-naming/（主人 t537） |
-| 用户级 GitHub | **baby-name** | **已撤销归档** Bots/_版本/已撤销-skill-20261024/baby-name/（主人 t537） |
+| 用户级 GitHub | **chinese-naming** | **已撤销归档** E:\coding\_版本\已撤销-skill-20261024\chinese-naming/（主人 t537） |
+| 用户级 GitHub | **baby-name** | **已撤销归档** E:\coding\_版本\已撤销-skill-20261024\baby-name/（主人 t537） |
 
 
 ## 2026-11-11 灵感技能（1.6 回填）
@@ -78,3 +79,9 @@
 | 灵感 | voice-preserving-editor | 保留作者声音的编辑；仅非商业测试，商用须另获授权；路径 `skills/voice-preserving-editor/`；来源 https://github.com/linxumoney/voice-preserving-editor |
 | 灵感 | wangxiaobo-skill | 王小波文风（技能名 wangxiaobo-perspective）；路径 `skills/wangxiaobo-skill/`；来源 https://github.com/nuwa-skills/wangxiaobo-skill |
 | 灵感 | camus-perspective | 加缪视角技能（候选，待主人确认是否当作「加缪文风」）；路径 `skills/camus-perspective/`；来源 https://github.com/IchenDEV/superman |
+
+## 2026-11-23 补登记
+
+| 来源 | Skill | 说明 |
+|---|---|---|
+| 自写 | lyrics-author | 中文作词技能，2026-10 已在库中，此次补进索引；路径 `skills/lyrics-author/` |
